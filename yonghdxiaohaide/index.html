@@ -1,0 +1,802 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hd小孩_高清儿童影像记录_儿童摄影风格指南</title>
+<meta name="description" content="hd小孩专注高清儿童影像记录与儿童摄影风格指南，分享光线、构图、造型与成长瞬间解析，并推荐亲子拍摄场景与实用清单。">
+<meta name="keywords" content="hd小孩,高清儿童影像,儿童摄影,成长记录,亲子拍摄">
+<meta name="author" content="hd小孩">
+<meta property="og:title" content="hd小孩_高清儿童影像记录_儿童摄影风格指南">
+<meta property="og:description" content="用高清视角记录孩子的成长瞬间，从光线、构图到造型与场景，读懂儿童影像的细节之美。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6bff;
+  --brand-dark:#1b44b8;
+  --brand-soft:#e8efff;
+  --accent:#ff9b3d;
+  --ink:#1d2433;
+  --ink-soft:#4a5468;
+  --line:#dbe2f0;
+  --bg:#f5f8ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,36,51,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+button{font:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+.wrap{width:min(1180px,92%);margin-inline:auto;}
+
+/* 顶部 */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,248,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--ink);
+  display:flex;align-items:center;gap:.45rem;text-decoration:none;
+}
+.logo span.dot{
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.logo:hover{text-decoration:none;}
+.nav-toggle{
+  margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;color:var(--brand-dark);font-weight:700;
+  display:none;
+}
+nav.main-nav{margin-left:auto;}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav.main-nav a{
+  display:block;padding:.4rem .75rem;border-radius:999px;color:var(--ink-soft);
+  font-weight:600;font-size:.95rem;transition:.25s;
+}
+nav.main-nav a:hover,nav.main-nav a.active{
+  background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;
+}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(60rem 24rem at 82% -20%,rgba(47,107,255,.20),transparent 60%),
+    radial-gradient(40rem 20rem at 5% 0%,rgba(255,155,61,.18),transparent 60%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(1.6rem,3vw,2.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.28;margin:0 0 .8rem;}
+.hero h1 em{font-style:normal;color:var(--brand-dark);}
+.hero p.lead{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.2rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  border-radius:999px;padding:.62rem 1.25rem;font-weight:700;border:1px solid transparent;
+  transition:.25s;display:inline-flex;align-items:center;gap:.4rem;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,107,255,.28);}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.hero-note{
+  margin-top:.9rem;font-size:.88rem;color:var(--ink-soft);
+  display:flex;gap:.5rem;align-items:center;
+}
+
+/* Section 通用 */
+section{padding:clamp(2rem,4.5vw,3.6rem) 0;}
+.section-head{max-width:760px;margin-bottom:1.6rem;}
+.section-head h2{font-size:clamp(1.3rem,2.4vw,1.9rem);margin:0 0 .5rem;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--brand-dark);background:var(--brand-soft);padding:.2rem .65rem;border-radius:999px;margin-bottom:.6rem;
+}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:clamp(1.2rem,2.4vw,1.6rem);color:var(--brand-dark);}
+.stat span{font-size:.86rem;color:var(--ink-soft);}
+
+/* 卡片网格 */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(29,36,51,.13);border-color:#c3d2ff;}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.05rem;margin:0;}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.92rem;}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;}
+.tag{
+  font-size:.75rem;color:var(--brand-dark);background:var(--brand-soft);
+  border-radius:999px;padding:.12rem .6rem;font-weight:700;
+}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.5rem;padding-top:.6rem;border-top:1px dashed var(--line);}
+.mini-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .7rem;font-size:.82rem;color:var(--ink-soft);transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.on{background:var(--brand-soft);border-color:#b9c9ff;color:var(--brand-dark);font-weight:700;}
+
+/* 筛选与搜索 */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;box-shadow:var(--shadow);margin-bottom:1.3rem;
+}
+.toolbar input[type="search"]{
+  flex:1 1 240px;min-width:200px;padding:.5rem .85rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;
+}
+.toolbar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,107,255,.15);}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .85rem;font-size:.86rem;color:var(--ink-soft);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.empty-tip{color:var(--ink-soft);padding:1rem;text-align:center;}
+
+/* 时间线/解析 */
+.insight-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem;align-items:start;}
+.insight{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1rem 1.15rem;box-shadow:var(--shadow);margin-bottom:.9rem;
+}
+.insight h3{margin:.1rem 0 .35rem;font-size:1.02rem;}
+.insight p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+.insight:nth-child(2n){border-left-color:var(--accent);}
+
+/* 图集 */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:.85rem;}
+.gallery figure{margin:0;border-radius:14px;overflow:hidden;position:relative;box-shadow:var(--shadow);}
+.gallery img{aspect-ratio:3/4;object-fit:cover;width:100%;transition:transform .5s;}
+.gallery figure:hover img{transform:scale(1.07);}
+.gallery figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.55rem .75rem;font-size:.82rem;
+  color:#fff;background:linear-gradient(transparent,rgba(15,22,40,.78));
+}
+
+/* 清单 */
+.checklist{display:grid;grid-template-columns:repeat(2,1fr);gap:.7rem;}
+.check-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.8rem 1rem;display:flex;gap:.6rem;align-items:flex-start;box-shadow:var(--shadow);
+}
+.check-item .mark{
+  flex:0 0 auto;width:1.35rem;height:1.35rem;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-dark);font-weight:800;font-size:.8rem;display:grid;place-items:center;
+}
+.check-item b{display:block;font-size:.96rem;}
+.check-item p{margin:.1rem 0 0;color:var(--ink-soft);font-size:.88rem;}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;}
+details.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.85rem 1.05rem;box-shadow:var(--shadow);
+}
+details.faq-item summary{
+  cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;
+}
+details.faq-item summary::-webkit-details-marker{display:none;}
+details.faq-item summary::after{content:"＋";color:var(--brand-dark);font-weight:800;}
+details.faq-item[open] summary::after{content:"－";}
+details.faq-item p{margin:.6rem 0 0;color:var(--ink-soft);font-size:.93rem;}
+
+/* 投稿/CTA */
+.cta-band{
+  background:linear-gradient(120deg,#1b44b8,#2f6bff 60%,#4f86ff);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin:0 0 .5rem;font-size:clamp(1.25rem,2.4vw,1.8rem);}
+.cta-band p{margin:0;color:#e6eeff;}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5);}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.24);}
+
+/* 页脚 */
+footer.site-footer{
+  background:#141b2c;color:#b9c3d8;padding:2.4rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .6rem;}
+footer.site-footer p{margin:0 0 .6rem;font-size:.9rem;}
+footer.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem;font-size:.9rem;}
+footer.site-footer a{color:#cfd8ea;}
+footer.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:.9rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast / 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,22,40,.55);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.4rem 1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .5rem;}
+.modal p{color:var(--ink-soft);font-size:.93rem;margin:0 0 .9rem;}
+.modal label{display:block;font-size:.86rem;font-weight:700;margin:.6rem 0 .25rem;}
+.modal input,.modal textarea{
+  width:100%;padding:.5rem .7rem;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.92rem;
+}
+.modal textarea{min-height:84px;resize:vertical;}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem;}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(47,107,255,.35);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .gallery{grid-template-columns:repeat(3,1fr);}
+  .hero-grid{grid-template-columns:1fr;gap:1.4rem;}
+  .insight-grid{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(29,36,51,.10);display:none;padding:.6rem .9rem;
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.15rem;}
+  nav.main-nav a{padding:.55rem .7rem;border-radius:10px;}
+  .cards{grid-template-columns:1fr;}
+  .gallery{grid-template-columns:repeat(2,1fr);}
+  .checklist{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .hero-actions .btn{flex:1 1 auto;justify-content:center;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"hd小孩",
+  "alternateName":"hd小孩 高清儿童影像",
+  "description":"hd小孩，专注高清儿童影像记录与儿童摄影风格指南，分享光线、构图、造型与成长瞬间解析。",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"hd小孩",
+    "foundingDate":"2019-05-18"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="hd小孩 首页"><span class="dot" aria-hidden="true"></span>hd小孩</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">关于hd小孩</a></li>
+        <li><a href="#styles">风格解析</a></li>
+        <li><a href="#gallery">影像图集</a></li>
+        <li><a href="#tips">拍摄清单</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">投稿联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">高清儿童影像 · 成长记录</span>
+        <h1 id="heroTitle">用 <em>hd小孩</em> 的高清视角，留住孩子最真实的一瞬</h1>
+        <p class="lead">hd小孩关注高清儿童影像的每一个细节：清晨窗边的逆光、跑动时的发丝、专注看蚂蚁时低垂的睫毛。我们把儿童摄影拆解成可学习的光线、构图、造型与场景方法，让每一帧成长记录都被认真对待。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#styles">查看风格解析</a>
+          <a class="btn btn-ghost" href="#gallery">浏览影像图集</a>
+        </div>
+        <div class="hero-note">
+          <span>📷</span><span>已累计整理 128 组亲子拍摄案例，覆盖 6 岁前成长阶段。</span>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1200&q=80" alt="hd小孩高清儿童影像：户外阳光下穿蓝色外套的小孩仰头微笑">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于我们</span>
+        <h2 id="aboutTitle">hd小孩是谁：一支专注成长影像的记录团队</h2>
+        <p>hd小孩成立于 2019 年，由影像编辑、自然光摄影师与儿童成长顾问共同组成。我们不追逐夸张的摆拍，而是相信高清儿童影像的价值在于"真实质感"——皮肤的自然纹理、衣服的褶皱、被风吹乱的头发，这些细节恰恰是孩子成长最可信的凭证。</p>
+      </div>
+      <div class="stats" role="list">
+        <div class="stat" role="listitem"><b>128</b><span>组亲子拍摄案例</span></div>
+        <div class="stat" role="listitem"><b>6 年</b><span>持续记录与整理</span></div>
+        <div class="stat" role="listitem"><b>3 大</b><span>成长阶段影像体系</span></div>
+        <div class="stat" role="listitem"><b>9 位</b><span>合作摄影师与顾问</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="styles" aria-labelledby="stylesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">风格解析</span>
+        <h2 id="stylesTitle">高清儿童影像的四条主线</h2>
+        <p>从光线、构图到造型与场景，hd小孩把儿童摄影中最常被忽略的部分拆开来讲，帮助家长判断一次拍摄到底"好在哪里"。</p>
+      </div>
+
+      <div class="toolbar">
+        <input type="search" id="searchInput" placeholder="搜索风格关键词，例如：逆光、抓拍、户外…" aria-label="搜索影像风格">
+        <div class="chips" id="chipGroup" role="group" aria-label="风格标签筛选">
+          <button class="chip active" data-tag="全部">全部</button>
+          <button class="chip" data-tag="光线">光线</button>
+          <button class="chip" data-tag="抓拍">抓拍</button>
+          <button class="chip" data-tag="造型">造型</button>
+          <button class="chip" data-tag="场景">场景</button>
+        </div>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-tag="光线">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=900&q=80" alt="hd小孩高清儿童影像：逆光中头发被阳光勾出金色轮廓的小孩">
+          </div>
+          <div class="card-body">
+            <h3>自然逆光：把成长拍成暖色调</h3>
+            <p>清晨或傍晚的低角度阳光会在孩子发丝边缘形成一圈柔和的亮线，这是高清儿童影像中最有记忆点的光。建议让光源位于孩子斜后方，用反光板或白色墙面补一点面部亮度，避免阴影吞掉眼神光。</p>
+            <div class="tag-row"><span class="tag">光线</span><span class="tag">自然光</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-like="38">♥ <span>38</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="抓拍">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=900&q=80" alt="hd小孩高清儿童影像：草地上奔跑抓拍的儿童动态瞬间">
+          </div>
+          <div class="card-body">
+            <h3>动态抓拍：快门要快，心要慢</h3>
+            <p>孩子真正放松时不会为镜头停留，抓拍的关键是把快门速度提到 1/500 秒以上，并预判下一次动作的方向。不要喊"看这里"，把拍摄点放在奔跑路线的前方，剩下的交给连拍，往往第 7、8 张才有最生动的表情。</p>
+            <div class="tag-row"><span class="tag">抓拍</span><span class="tag">动态</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-like="52">♥ <span>52</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="造型">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1503919545889-aef636e10ad4?auto=format&fit=crop&w=900&q=80" alt="hd小孩高清儿童影像：穿素色针织衣的小孩在窗前侧身站立">
+          </div>
+          <div class="card-body">
+            <h3>素色造型：让注意力回到孩子本身</h3>
+            <p>高清儿童影像里，衣服越简单越耐看。米灰、雾蓝、豆绿这类低饱和色能稳住画面，避免抢夺面部细节。面料上优先选择针织与纯棉，轻微的褶皱在逆光下会形成柔和层次，比挺括的硬质服装更接近生活质感。</p>
+            <div class="tag-row"><span class="tag">造型</span><span class="tag">穿搭</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-like="41">♥ <span>41</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="场景">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1544776193-352d25ca82cd?auto=format&fit=crop&w=900&q=80" alt="hd小孩高清儿童影像：窗边光线下小孩趴在地板上看书">
+          </div>
+          <div class="card-body">
+            <h3>室内窗光：一间屋子就是一座影棚</h3>
+            <p>靠近窗户 1 米内是室内最稳定的光线区。侧窗光让脸分成明暗两半，适合表现安静的阅读与思考；顶窗光则柔和均匀，适合大人们想记录的婴幼儿细节。拍摄时关掉顶灯，避免色温混乱造成偏色。</p>
+            <div class="tag-row"><span class="tag">场景</span><span class="tag">室内</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-like="29">♥ <span>29</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="场景">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519457431-44ccd64a579b?auto=format&fit=crop&w=900&q=80" alt="hd小孩高清儿童影像：海边浅水区小孩低头看水流">
+          </div>
+          <div class="card-body">
+            <h3>户外水边：白色衣角与风的形状</h3>
+            <p>水边场景自带反光，能把光线反射到孩子脸下方，削弱阴影。选择上午九点前后或下午四点之后，斜射光配合浅水反光，会让高清儿童影像的通透感明显提升。注意提前评估安全距离，让家长始终在取景范围外候场。</p>
+            <div class="tag-row"><span class="tag">场景</span><span class="tag">自然光</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-like="35">♥ <span>35</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="光线">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=900&q=80" alt="hd小孩高清儿童影像：室内柔和侧光下小孩专注画画">
+          </div>
+          <div class="card-body">
+            <h3>高光保护：别让额头先过曝</h3>
+            <p>儿童皮肤对高光敏感，一旦额头与鼻尖过曝，后期很难救回层次。实拍时把曝光补偿定在 -0.3 到 -0.7 EV，用直方图确认右侧没有大面积溢出，再在后期提亮阴影，这样高清儿童影像的皮肤质感会更干净。</p>
+            <div class="tag-row"><span class="tag">光线</span><span class="tag">曝光</span></div>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" data-like="44">♥ <span>44</span></button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的风格，换个关键词试试，例如"逆光""抓拍"。</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">影像观察</span>
+        <h2 id="insightTitle">hd小孩的影像观察笔记</h2>
+        <p>我们把日常整理中反复出现的判断整理成笔记，这些内容不针对某一个孩子，而是希望帮助家长在选片、看片时更有方向。</p>
+      </div>
+      <div class="insight-grid">
+        <div>
+          <div class="insight">
+            <h3>眼神光比笑容更值得保留</h3>
+            <p>孩子被指挥着挤出笑容时，眼睛往往是空的；而真正专注时的眼神，哪怕嘴角没动，也带着光。挑片时先看眼睛，再决定要不要这张。</p>
+          </div>
+          <div class="insight">
+            <h3>让画面留一点"没收拾好"</h3>
+            <p>歪掉的袜子、嘴边的一粒面包屑、被抓皱的衣角，这些细节让高清儿童影像有了可被回忆的入口，比整整齐齐地站好更耐看。</p>
+          </div>
+          <div class="insight">
+            <h3>背景干净就成功了一半</h3>
+            <p>儿童摄影无需复杂布景。找一面同色墙、一片草地或一扇干净的窗，把注意力从边缘收回到中央，孩子的表情才有落脚点。</p>
+          </div>
+        </div>
+        <div>
+          <div class="insight">
+            <h3>蹲下来，和孩子的视线齐平</h3>
+            <p>成人站立的俯拍视角会让孩子显得渺小。把相机降到孩子眼睛的高度，世界会变成他熟悉的尺度，画面里的距离感一下子就亲近了。</p>
+          </div>
+          <div class="insight">
+            <h3>用连拍记录"过程"而非"结果"</h3>
+            <p>一次吹泡泡、一次从滑梯滑下，真正动人的是中间那些表情变化。连拍后的十张里，往往只有一张能定义这一次拍摄。</p>
+          </div>
+          <div class="insight">
+            <h3>成组叙事比单张精修更有价值</h3>
+            <p>把同一场景下的远景、中景与特写并排看，成长记录的叙事感才会出现。hd小孩建议每组作品保留 3 到 5 张，形成完整的观看节奏。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">影像图集</span>
+        <h2 id="galleryTitle">四组高清儿童影像精选</h2>
+        <p>以下画面均来自公开影像素材，用于说明光线、构图与场景在儿童摄影中的具体呈现方式。</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519391419917-7b7d6a1d4c8c?auto=format&fit=crop&w=700&q=80" alt="hd小孩高清儿童影像图集：小孩在落叶堆中抬头看镜头">
+          <figcaption>秋日落叶 · 低机位抓拍</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522771930-78848d9293e8?auto=format&fit=crop&w=700&q=80" alt="hd小孩高清儿童影像图集：小孩在室内窗边玩积木">
+          <figcaption>窗边积木 · 侧窗光</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=700&q=80" alt="hd小孩高清儿童影像图集：小孩趴着翻看书页">
+          <figcaption>阅读时刻 · 柔和顶窗光</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?auto=format&fit=crop&w=700&q=80" alt="hd小孩高清儿童影像图集：户外阳光下小孩拉着父母的手">
+          <figcaption>牵手同行 · 逆光剪影</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips" aria-labelledby="tipsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">拍摄清单</span>
+        <h2 id="tipsTitle">一次亲子拍摄前的准备清单</h2>
+        <p>按照以下六项准备，大多数家庭都能在半天内完成一组可用性很高的高清儿童影像记录。</p>
+      </div>
+      <div class="checklist">
+        <div class="check-item"><span class="mark">1</span><div><b>时间窗选在情绪最好的两小时</b><p>多数孩子在上午九点到十一点状态最稳定，午睡前后的两个时段也值得考虑，避免饭前与睡意来袭的时段。</p></div></div>
+        <div class="check-item"><span class="mark">2</span><div><b>衣服提前试穿一次</b><p>新衣的标签、硬领口与过紧的袖口都会让孩子反复抓挠，影响表情自然度。提前洗一遍并试穿确认舒适度。</p></div></div>
+        <div class="check-item"><span class="mark">3</span><div><b>带一件熟悉的安抚物</b><p>小毯子、玩偶或一本常看的书，能在陌生环境里快速建立安全感，也常成为画面里自然的道具。</p></div></div>
+        <div class="check-item"><span class="mark">4</span><div><b>提前踩点光线</b><p>到现场先看窗朝向与遮挡物，判断哪个时段光最柔。光线是高清儿童影像的底色，值得多花十分钟。</p></div></div>
+        <div class="check-item"><span class="mark">5</span><div><b>准备零食与水，别准备"表演"</b><p>补充能量比反复叮嘱有用。不要把拍摄变成任务，孩子放松下来，镜头里的呼吸感才会出现。</p></div></div>
+        <div class="check-item"><span class="mark">6</span><div><b>留出十五分钟纯玩耍时间</b><p>开拍前先不举相机，让孩子熟悉场地和节奏。等到他们忘记被拍这件事，抓拍的成功率会明显提高。</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于高清儿童影像的常见疑问</h2>
+        <p>以下是家长最常问到的问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>孩子一直躲镜头怎么办？</summary>
+          <p>多数情况不是孩子排斥拍摄，而是排斥"被要求"。试着先放下相机陪玩十分钟，让快门声变得无关紧要；或者让孩子自己按几次快门，把拍摄变成游戏的一部分。</p>
+        </details>
+        <details class="faq-item">
+          <summary>室内光线偏暗，一定需要补光灯吗？</summary>
+          <p>不一定。优先把拍摄位置移到靠近窗户处，拉开窗帘让自然光进来，再用白色泡沫板或浅色墙面做反光。若必须使用补光灯，请选择色温可调、可加柔光罩的款式，并降低输出避免面部过硬。</p>
+        </details>
+        <details class="faq-item">
+          <summary>高清儿童影像后期应该处理到什么程度？</summary>
+          <p>建议以"修正"为主：校正白平衡、调整曝光与高光层次、轻微提升对比，保留皮肤纹理与真实发丝。过度磨皮与强滤镜会削弱高清记录的意义。</p>
+        </details>
+        <details class="faq-item">
+          <summary>什么阶段的成长记录最值得优先整理？</summary>
+          <p>如果时间有限，优先整理 0 到 3 岁，尤其是会走、会跑之后的半年。这期间外貌变化最快，动作也最不可预测，影像的可回看价值最高。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contactTitle">把你的成长影像故事投给 hd小孩</h2>
+          <p>如果你有一组自己满意的亲子拍摄记录，欢迎投稿。我们会挑选合适的案例整理成专题，与更多家庭分享光线、构图与陪伴的细节。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end;">
+          <button class="btn btn-ghost" id="openSubmit">我要投稿</button>
+          <button class="btn btn-ghost" id="copyLink">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>hd小孩</h3>
+        <p>专注高清儿童影像记录与儿童摄影方法分享，用真实、清晰、有温度的视角保存成长瞬间。</p>
+        <p>联系邮箱：hello@hdxiaohai.example</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#about">关于hd小孩</a></li>
+          <li><a href="#styles">风格解析</a></li>
+          <li><a href="#gallery">影像图集</a></li>
+          <li><a href="#tips">拍摄清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关关键词</h3>
+        <ul>
+          <li><a href="#styles">高清儿童影像</a></li>
+          <li><a href="#gallery">儿童摄影风格</a></li>
+          <li><a href="#tips">亲子拍摄准备</a></li>
+          <li><a href="#faq">成长记录建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 hd小孩 · 儿童影像记录品牌</span>
+      <span>更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="submitModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <h3 id="submitTitle">投稿给 hd小孩</h3>
+    <p>填写影像故事的基本信息，我们会在一周内给予回复。</p>
+    <label for="subName">称呼</label>
+    <input id="subName" type="text" placeholder="例如：林妈妈">
+    <label for="subDesc">影像故事简介</label>
+    <textarea id="subDesc" placeholder="拍摄时间、场景与你想记录的画面…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="closeSubmit">取消</button>
+      <button class="btn btn-primary" id="sendSubmit">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 筛选与搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === '全部') || tag.indexOf(currentTag) !== -1;
+      var searchOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && searchOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-like'), 10) || 0;
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('on');
+      span.textContent = liked ? base + 1 : base;
+      if(liked){ showToast('已为这条风格解析点赞'); }
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var fav = btn.classList.toggle('on');
+      btn.textContent = fav ? '★ 已收藏' : '☆ 收藏';
+      showToast(fav ? '已收藏到你的清单' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      showToast('页面链接已复制');
+    }
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  function openModal(){
+    modal.classList.add('show');
+    modal.setAttribute('aria-hidden','false');
+    document.getElementById('subName').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    modal.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('closeSubmit').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.getElementById('sendSubmit').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    if(!name){ showToast('请先填写称呼'); return; }
+    closeModal();
+    document.getElementById('subName').value = '';
+    document.getElementById('subDesc').value = '';
+    showToast('投稿已提交，感谢分享你的成长影像');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
